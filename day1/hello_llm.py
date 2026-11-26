@@ -12,10 +12,14 @@ client=Groq(api_key=my_api_key)
 model="openai/gpt-oss-20b"
 role="user"
 prompt="Write a short poem about the beauty of nature."
+system_message={
+    "role":"system",
+    "content":"You are a helpful assistant that writes poems."
+}
 message={
     "role":role,
     "content":prompt
 }
-messages=[message]
-response=client.chat.completions.create(model=model, messages=messages)
+messages=[system_message, message]
+response=client.chat.completions.create(model=model, messages=messages,temperature=0)
 print(response)
