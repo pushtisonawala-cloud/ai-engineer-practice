@@ -41,3 +41,5 @@ def chat_with_ai(profile_context, messages):
 
         if content:
             yield content
+
+

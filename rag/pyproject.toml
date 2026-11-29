@@ -1,0 +1,25 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Retrieval-augmented generation course project."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.0",
+    "groq>=1.7",
+    "numpy>=1.26",
+    "pypdf>=5.0",
+    "python-docx>=1.1",
+    "python-dotenv>=1.2",
+    "sentence-transformers>=3.0",
+]
+
+[project.scripts]
+rag = "main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main", "full_rag"]
