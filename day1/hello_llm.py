@@ -11,7 +11,7 @@ if not my_api_key:
     raise ValueError("GROQ_API_KEY environment variable is not set.")
 
 client=Groq(api_key=my_api_key)
-class Ticket(BaseModel):
+class Ticket(BaseModel):8    
     name:str
     email:str
     issue:str

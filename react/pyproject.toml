@@ -1,0 +1,23 @@
+[project]
+name = "resume-parser"
+version = "0.1.0"
+description = "Parse resumes and compare candidates with a job description using Groq."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "groq>=1.7.0",
+    "pydantic>=2.0",
+    "python-docx>=1.1",
+    "python-dotenv>=1.2",
+    "pypdf>=5.0",
+]
+
+[project.scripts]
+resume-parser = "resume_parser:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["resume_parser"]
