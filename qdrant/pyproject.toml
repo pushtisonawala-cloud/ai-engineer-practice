@@ -1,0 +1,22 @@
+[project]
+name = "qdrant-practice"
+version = "0.1.0"
+description = "Qdrant-backed retrieval-augmented generation project."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "groq>=1.7",
+    "python-dotenv>=1.2",
+    "qdrant-client>=1.14",
+    "sentence-transformers>=3.0",
+]
+
+[project.scripts]
+qdrant-practice = "main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main", "quadrantfull"]
